@@ -2,7 +2,9 @@
 
 A Flutter mobile prototype for Android and iOS by concept team **Paisa Vasul**. Try a simulated UPI checkout, see why a payment was paused before PIN entry, and prepare a dispute summary.
 
-[Read the original one-page proposal](docs/Paytm_Shield_AI_One_Page.pdf) · Yogish Reddy Dwarampudi and Bobby Nandigam
+[Read the original one-page proposal](docs/Paytm_Shield_AI_One_Page.pdf)
+
+**Team Paisa Vasul** — Yogish Reddy Dwarampudi, Bobby Nandigam, and Yaswanth Gudluru
 
 ## Walk through a suspected scam
 
